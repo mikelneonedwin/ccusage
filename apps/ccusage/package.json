@@ -23,7 +23,7 @@
   ],
   "type": "module",
   "scripts": {
-    "build": "node init && scripts/ensure-native-binary.nu && publint",
+    "build": "scripts/ensure-native-binary.nu && publint",
     "prepack": "pnpm run build"
   },
   "devDependencies": {
