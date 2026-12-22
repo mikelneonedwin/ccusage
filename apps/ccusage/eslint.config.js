@@ -9,4 +9,4 @@ const config = ryoppippi({
 	stylistic: false,
 });
 
-export default config;																																																																																																																																																																																																																																																																										
+export default config;
